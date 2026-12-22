@@ -13,7 +13,7 @@
     <li><a href="#common-instructions">Common Instructions</a></li>
     <li><a href="#mandatory-part">Mandatory Part</a></li>
     <li><a href="#code-overview">Code Overview</a></li>
-    <li><a href="#demo">Demo</a></li>
+    <li><a href="#render">Render</a></li>
     <li><a href="#conclusion">Conclusion</a></li>
 </ul>
 </nav>
@@ -122,14 +122,14 @@ cc -Wall -Wextra -Werror -I Includes Src/*.c -o push_swap
 
 <div align="left">
 
-### Demo![---------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-<section id="demo">
+### Render![---------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
+<section id="render">
 
 <p>Output of the program for five numbers: the two smallest values go to <code>b</code>, the three others are sorted, then <code>b</code> comes back.</p>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/FlorentBelotti/42_cursus_push_swap/main/assets/push_swap_output.png" alt="Terminal output of ./push_swap 3 1 5 2 4: ra, pb, ra, pb, sa, pa, pa" width="60%">
+<img src="https://raw.githubusercontent.com/FlorentBelotti/42_cursus_push_swap/8ed65d978e5c66d464ea6014c1904ef9a9454c27/assets/push_swap_output.png" alt="Terminal output of ./push_swap 3 1 5 2 4: ra, pb, ra, pb, sa, pa, pa" width="60%">
 
 </div>
 </section>
